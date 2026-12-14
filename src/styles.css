@@ -142,3 +142,23 @@
     color: var(--color-foreground);
   }
 }
+
+@theme inline {
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Work Sans", system-ui, sans-serif;
+}
+
+.diff-remove {
+  background: oklch(0.94 0.035 25);
+  color: oklch(0.42 0.12 25);
+  border-radius: 3px;
+}
+.diff-add {
+  background: oklch(0.93 0.045 155);
+  color: oklch(0.35 0.08 155);
+  border-radius: 3px;
+}
+.guardrail-card {
+  background: oklch(0.96 0.055 85);
+  color: oklch(0.38 0.07 65);
+}
